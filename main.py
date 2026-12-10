@@ -1,7 +1,11 @@
 import streamlit as st
 import pandas as pd
 import random
-
+st.markdown("""
+<style>
+.stMetric { background-color: #111111; padding: 10px; border-radius: 10px; margin-bottom: 10px; }
+</style>
+""", unsafe_allow_html=True)
 st.set_page_config(page_title="HABIBI Bot", page_icon="🤖")
 st.title("🤖 HABIBI Bot")
 st.write("Grok Meme Coin Trading Desk - LIVE")
